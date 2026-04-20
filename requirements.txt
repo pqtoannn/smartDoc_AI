@@ -1,0 +1,29 @@
+# Core Framework
+streamlit==1.41.1
+langchain==0.3.16
+langchain-community==0.3.16
+langchain-text-splitters==0.3.5
+
+# Vector Store
+faiss-cpu==1.9.0
+
+# Embeddings
+sentence-transformers
+huggingface-hub
+
+# Document Processing
+pdfplumber
+pypdf
+python-docx
+
+# LLM
+langchain-ollama
+torch
+numpy
+pandas
+
+# Hybrid Search (Q7)
+rank-bm25
+
+# Cross-Encoder Re-ranking (Q9)
+# sentence-transformers already included above
