@@ -1,0 +1,25 @@
+# Python Environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+*.log
+
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+
+# User Data and DBs
+*.db
+*.sqlite3
+
+# Env Variables
+.env
+.streamlit/secrets.toml
+
+tests_and_logs/
+guide/
+documentation/
+test_toan_dien_he_thong.py

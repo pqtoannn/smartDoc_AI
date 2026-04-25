@@ -8,6 +8,8 @@ huggingface-hub
 pdfplumber
 pypdf
 python-docx
+docx2txt
+langchain-ollama
 torch
 numpy
 pandas
